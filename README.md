@@ -2,7 +2,7 @@
 
 An interactive Reinforcement Learning (RL) project built with Python, NumPy, and Pygame. Design your own custom mazes with your mouse, train a Q-Learning agent in real time, and watch it navigate to the goal over a live Q-value heatmap.
 
-## ✨ Features
+##  Features
 
 * **Interactive Maze Builder:** Draw and erase walls directly on the grid using your mouse before training begins.  
 * **Custom Grid Sizing:** Choose your preferred grid dimensions at startup.  
@@ -10,14 +10,14 @@ An interactive Reinforcement Learning (RL) project built with Python, NumPy, and
 * **Live Q-Value Heatmap:** Visualizes the agent's learned knowledge by coloring tiles from **Blue** (low Q-value / cold) to **Red** (high Q-value / hot).  
 * **Stuck Failsafe:** Automatically detects if the agent is trapped in an unsolvable maze or infinite loop and halts movement safely.
 
-## 📋 Prerequisites
+##  Prerequisites
 
 Make sure you have Python 3.x installed, along with the following libraries:
 
 * `numpy`  
 * `pygame`
 
-## 🚀 Installation
+##  Installation
 
 1. Clone this repository:
 
@@ -32,7 +32,7 @@ cd your-repo-name
 pip install numpy pygame
 ```
 
-## 🎮 Usage
+##  Usage
 
 Run the script from your terminal:
 
@@ -50,7 +50,7 @@ python maze2.py
 3. **Phase 2 – Training:** The agent will train for 1,500 episodes behind the scenes.  
 4. **Phase 3 – Visualization:** Watch the white agent follow the optimal learned path across the color-coded Q-value heatmap. Once it reaches the goal, it pauses for 1 second and replays the run.
 
-## 🧠 How It Works
+##  How It Works
 
 ### Q-Learning Algorithm
 
@@ -82,7 +82,7 @@ The maximum Q-value of each visited path tile is normalized and mapped to an HSV
 * **Green / Yellow:** Intermediate Q-values.  
 * **Red (Hot):** Higher Q-values (cells leading directly to the goal).
 
-## 🛠️ Customization
+##  Customization
 
 You can easily tweak the simulation by modifying the constants at the top of `maze2.py`:
 
